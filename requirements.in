@@ -9,4 +9,4 @@ Authlib==1.9.1
 httpx==0.28.1
 # Security-patched transitive overrides used by Streamlit's runtime:
 Pillow==13.0.0
-pyarrow==23.0.1
+pyarrow==26.0.1
